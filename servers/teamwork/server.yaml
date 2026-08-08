@@ -14,7 +14,7 @@ about:
 source:
   project: https://github.com/teamwork/mcp
   branch: main
-  commit: 9e26e66a0592c56065b22a9507c460f9c05be277
+  commit: 7d4a1ccb89ba06d838a009cc79c0972126f09ee5
 config:
   description: Configure the connection to Teamwork.com MCP server
   secrets:
